@@ -18,3 +18,4 @@ Possible problems/solutions to cover for the samples are topics like the followi
 - Retail (Products recommendations)
 - Next Best Action (Financial)
 
+As mentioned, the cases above are still just possible examples still to be properly defined.
